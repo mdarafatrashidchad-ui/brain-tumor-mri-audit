@@ -26,7 +26,14 @@ SHA-256 of the sorted `path|md5` list of the Kaggle copy: `a0e712772f18d352942ac
 
 Perceptual hashes do not match mirrored images, so `bdneuro_hash_matches.csv` alone undercounts the duplicates. "Copy" means an image correlation above 0.98; slices of different Figshare patients stayed below that value in our check. This is an image test, not proof of patient identity.
 
-`results/plane_stratified_reliance.csv` gives the tumor-removal accuracy per class and imaging plane.
+## Results (`results/`)
+
+| File | Content |
+|---|---|
+| `repeat_gap.csv`, `repeat_gap_per_repeat.csv` | Leakage gap (slice split minus patient split) over five 5-fold partitions, six models |
+| `p2_old_vs_flipaware.csv` | Kaggle accuracy on the hash-grouped split (`old`) and on the split that also groups mirrored copies (`new`) |
+| `external_accuracy_clean_subset.csv` | External accuracy on all images and on images with no detected copy |
+| `plane_stratified_reliance.csv` | Tumor-removal accuracy per class and imaging plane |
 
 ## Scripts (`scripts/`)
 
