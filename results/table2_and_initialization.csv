@@ -1,0 +1,31 @@
+protocol,test_set,n_images,model,init,learning_rate,acc_pct,acc_lo,acc_hi,macro_f1_pct,f1_lo,f1_hi,ece_pct
+P1,internal (Figshare),3064,Baseline-A,random,1e-3,87.04,84.22,89.61,85.41,82.41,87.86,5.92
+P1,internal (Figshare),3064,Baseline-B,random,1e-3,85.22,82.09,88.13,83.35,80.22,86.35,6.73
+P1,internal (Figshare),3064,MSD-SE,random,1e-3,87.04,84.28,89.70,85.82,82.77,88.44,3.64
+P1,internal (Figshare),3064,MobileNetV3-S,ImageNet,3e-4,91.51,88.84,93.72,90.00,86.91,92.56,5.04
+P1,internal (Figshare),3064,EfficientNet-B0,ImageNet,3e-4,94.39,92.07,96.22,93.55,90.88,95.68,3.53
+P1,internal (Figshare),3064,ResNet18,ImageNet,3e-4,92.62,90.24,94.66,91.64,88.81,93.84,4.17
+P1,"external (BDNeuro, no detected copy)",212,Baseline-A,random,1e-3,60.00,54.31,65.12,55.56,49.94,60.41,26.68
+P1,"external (BDNeuro, no detected copy)",212,Baseline-B,random,1e-3,47.26,41.89,52.06,45.39,39.67,50.18,37.95
+P1,"external (BDNeuro, no detected copy)",212,MSD-SE,random,1e-3,52.26,46.95,57.18,52.13,47.23,56.60,27.65
+P1,"external (BDNeuro, no detected copy)",212,MobileNetV3-S,ImageNet,3e-4,81.42,77.29,85.37,79.19,74.70,83.26,14.25
+P1,"external (BDNeuro, no detected copy)",212,EfficientNet-B0,ImageNet,3e-4,85.19,81.07,88.79,83.80,79.49,87.60,10.52
+P1,"external (BDNeuro, no detected copy)",212,ResNet18,ImageNet,3e-4,86.79,83.01,90.14,85.81,81.75,89.42,9.09
+P1,"external (BDNeuro, no detected copy)",212,MobileNetV3-S,random,1e-3,69.53,65.07,73.79,67.46,62.33,71.72,20.44
+P1,"external (BDNeuro, no detected copy)",212,EfficientNet-B0,random,1e-3,73.30,68.59,77.55,71.64,66.59,75.98,16.40
+P1,"external (BDNeuro, no detected copy)",212,ResNet18,random,1e-3,57.64,51.81,63.12,58.07,52.68,63.08,30.62
+P1,"external (BDNeuro, no detected copy)",212,MobileNetV3-S,random,3e-4,63.49,59.13,67.66,62.13,57.40,66.42,22.36
+P1,"external (BDNeuro, no detected copy)",212,EfficientNet-B0,random,3e-4,62.08,57.35,66.40,59.56,54.81,63.74,22.47
+P1,"external (BDNeuro, no detected copy)",212,ResNet18,random,3e-4,58.68,53.76,63.37,58.74,53.98,63.30,30.78
+P2,internal (Kaggle v2),about 1051 per seed,Baseline-A,random,1e-3,92.26,90.51,93.81,92.26,89.95,93.55,
+P2,internal (Kaggle v2),about 1051 per seed,Baseline-B,random,1e-3,89.28,87.09,91.13,89.21,86.63,90.69,
+P2,internal (Kaggle v2),about 1051 per seed,MSD-SE,random,1e-3,95.18,93.91,96.31,95.19,93.76,96.16,
+P2,internal (Kaggle v2),about 1051 per seed,MobileNetV3-S,ImageNet,3e-4,95.56,94.43,96.57,95.60,94.44,96.56,
+P2,internal (Kaggle v2),about 1051 per seed,EfficientNet-B0,ImageNet,3e-4,96.99,95.98,97.87,97.00,95.83,97.82,
+P2,internal (Kaggle v2),about 1051 per seed,ResNet18,ImageNet,3e-4,96.07,94.92,97.03,96.07,94.87,96.98,
+P2,"external (BDNeuro, no detected copy)",257,Baseline-A,random,1e-3,67.44,62.81,72.16,64.27,59.22,68.88,
+P2,"external (BDNeuro, no detected copy)",257,Baseline-B,random,1e-3,59.66,54.04,64.65,54.70,49.11,59.56,
+P2,"external (BDNeuro, no detected copy)",257,MSD-SE,random,1e-3,83.27,78.87,87.14,82.58,77.77,86.60,
+P2,"external (BDNeuro, no detected copy)",257,MobileNetV3-S,ImageNet,3e-4,91.31,87.92,94.23,90.62,86.87,93.67,
+P2,"external (BDNeuro, no detected copy)",257,EfficientNet-B0,ImageNet,3e-4,93.00,89.23,95.82,92.29,88.21,95.41,
+P2,"external (BDNeuro, no detected copy)",257,ResNet18,ImageNet,3e-4,86.77,82.76,90.42,85.65,81.27,89.50,

@@ -1,0 +1,7 @@
+model,n_images,acc_patient_in_training_pct,acc_patient_not_in_training_pct,difference_pp,diff_lo,diff_hi
+Baseline-A,1651,81.8,72.6,9.2,6.2,12.6
+Baseline-B,1651,83.0,73.9,9.1,5.9,12.2
+MSD-SE,1651,72.4,68.9,3.4,-0.2,7.4
+MobileNetV3-S,1651,89.8,83.9,6.0,3.5,8.8
+EfficientNet-B0,1651,94.0,87.2,6.8,4.4,10.0
+ResNet18,1651,93.3,86.7,6.6,3.9,9.7
