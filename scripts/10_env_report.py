@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-10_env_report.py -- facts the reviewers asked for (R5-4 hardware/software, R7-2 exact Kaggle release), read-only.
+10_env_report.py -- hardware, software versions and exact Kaggle release, read-only.
 
 Prints and writes review/env_report.md with
   * Python / OS / PyTorch / torchvision versions, the GPU name and driver as PyTorch sees them, key package versions

@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """
-12_dup_pairs.py -- (a) matched-pair list for the BDNeuro duplication claim (R5-2) and
-                   (b) a blind sample of flagged pairs for manual verification (R7-4).
+12_dup_pairs.py -- (a) matched-pair list of BDNeuro and public images, and
+                   (b) a random sample of flagged pairs for a visual check
+                       (labeling and review procedure: Section III-B of the paper).
 
 Uses exactly the definitions of 02_dedup_split.py: 64-bit pHash and dHash on the grayscale image, a pair is "near-duplicate"
 when pHash distance <= 6 AND dHash distance <= 6 (d = max of the two), exact copies are the MD5 matches, and images that
@@ -120,7 +121,7 @@ def main():
     print("BDNeuro images with an exact (byte-identical) partner:", int(rows[rows['exact_copy_md5']]['bdneuro_file'].nunique()))
     print("label agreement of the closest partner:", f"{100 * (best['bdneuro_class'] == best['partner_class']).mean():.1f} %")
 
-    # ---- blind sample of non-exact pairs, one (closest) partner per BDNeuro image --------------------------------
+    # ---- random sample of non-exact pairs, one (closest) partner per BDNeuro image --------------------------------
     # images that also have a byte-identical partner are duplicates by definition, so they are left out of the sample
     has_exact = set(rows.loc[rows["exact_copy_md5"], "bdneuro_file"])
     cand = rows[~rows["bdneuro_file"].isin(has_exact)].sort_values(["d", "partner_dataset", "partner_file"])

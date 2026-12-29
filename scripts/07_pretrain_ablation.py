@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-07_pretrain_ablation.py -- step "ga": is the advantage of the torchvision models due to ImageNet pretraining or to the
+07_pretrain_ablation.py -- is the advantage of the torchvision models due to ImageNet pretraining or to the
 architecture?  No GPU; reads the predictions written by 03_train_eval.py.
 
 Compared (same architecture, same folds / seeds, same recipe -- only the initialisation differs):

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 06_ext_sensitivity.py -- how much do the external (BDNeuro) results depend on the near-duplicate threshold, and how much
-would they be inflated WITHOUT cross-source de-duplication?   (Step "gha" of the plan; no training.)
+would they be inflated WITHOUT cross-source de-duplication?   (No training.)
 
 It NEVER writes splits.csv. Everything goes to --out.
 

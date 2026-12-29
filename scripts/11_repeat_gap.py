@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-11_repeat_gap.py -- leakage gap (P0 accuracy - P1 accuracy) over several independent 5-fold partitions (reviewer R7-1).
+11_repeat_gap.py -- leakage gap (P0 accuracy - P1 accuracy) over several independent 5-fold partitions.
 
 Reads the out-of-fold test predictions that 03_train_eval.py wrote:
     <runs>/<P0|P1>/<model>/s<seed>/pred_test.csv

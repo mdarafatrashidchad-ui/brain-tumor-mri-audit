@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """
-13_dup_verify_stats.py -- false-match rate of the near-duplicate rule from the manually labelled sample (R7-4).
+13_dup_verify_stats.py -- false-match rate of the near-duplicate rule from the labelled sample
+                          (labeling and review procedure: Section III-B of the paper).
 
 Inputs : review/dup_check/labels.csv  (pair_id, label in S/D/U)   and   key_DO_NOT_OPEN_before_labelling.csv
 Output : review/dup_check/verification_summary.md  (+ .csv)
@@ -69,7 +70,7 @@ def main():
     pooled_D = int(t["D"].sum())
     pooled_n = int((t["S"] + t["D"]).sum())
     t.to_csv(d / "verification_summary.csv", index=False)
-    L = ["# Manual verification of near-duplicate pairs", "",
+    L = ["# Visual check of near-duplicate pairs", "",
          "| d (max Hamming) | BDNeuro images in bin | labelled | same (S) | different (D) | unsure (U) | false-match rate | 95 % Wilson CI | label agreement |",
          "|---|---|---|---|---|---|---|---|---|"]
     for _, r in t.iterrows():

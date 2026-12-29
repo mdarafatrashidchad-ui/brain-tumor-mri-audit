@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-02c_cv_repeats.py -- extra, independent 5-fold partitions of the Figshare protocols (reviewer R7-1).
+02c_cv_repeats.py -- extra, independent 5-fold partitions of the Figshare protocols.
 
 02b_cv_splits.py made ONE partition (seed 0) and stored fold k as seed id 10+k.  This script adds R more partitions
 with the same logic (P0 = stratified slice folds, P1 = patient-grouped stratified folds, test 20 % / val 10 % / train 70 %),
