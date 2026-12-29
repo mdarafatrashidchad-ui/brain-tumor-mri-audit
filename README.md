@@ -21,7 +21,7 @@ SHA-256 of the sorted `path|md5` list of the Kaggle copy: `a0e712772f18d352942ac
 | `bdneuro_hash_matches.csv` | 9,577 pairs: 4,543 BDNeuro images that match a Kaggle or Figshare image (pHash and dHash distance at most 6); 3,315 of them have a byte-identical partner |
 | `bdneuro_external_set_check.csv` | The other 1,398 BDNeuro images, checked for mirrored, rotated and contrast-changed copies: 713 copy, 428 probable copy, 257 no match |
 | `kaggle_internal_copies.csv` | 21,041 copy pairs inside the Kaggle release, including mirrored and upside-down copies |
-| `visual_check_150_pairs_ai.csv` | Visual check of 150 random hash matches that are not byte-identical. **Labels were made by an AI model (Claude), not by a person** |
+| `visual_check_150_pairs_ai.csv` | Visual check of 150 random hash matches that are not byte-identical. **An AI model (Claude) made the labels; an author then viewed all 150 pairs and reported no error** |
 | `figshare_plane_labels.csv` | Imaging plane of each Figshare slice. **Labeled by an AI model (1,136 slices viewed) and a classifier trained on those labels**, not by a radiologist |
 
 Perceptual hashes do not match mirrored images, so `bdneuro_hash_matches.csv` alone undercounts the duplicates. "Copy" means an image correlation above 0.98; slices of different Figshare patients stayed below that value in our check. This is an image test, not proof of patient identity.
