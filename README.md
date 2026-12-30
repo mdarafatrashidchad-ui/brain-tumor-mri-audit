@@ -21,8 +21,20 @@ SHA-256 of the sorted `path|md5` list of the Kaggle copy: `a0e712772f18d352942ac
 | `bdneuro_hash_matches.csv` | 9,577 pairs: 4,543 BDNeuro images that match a Kaggle or Figshare image (pHash and dHash distance at most 6); 3,315 of them have a byte-identical partner |
 | `bdneuro_external_set_check.csv` | The other 1,398 BDNeuro images, checked for mirrored, rotated and contrast-changed copies: 713 copies, 428 uncertain (`probable_copy` in the file; correlation above 0.94 and up to 0.98), 257 with no detected copy |
 | `kaggle_internal_copies.csv` | 21,041 copy pairs inside the Kaggle release, including mirrored and upside-down copies |
-| `visual_check_150_pairs_ai.csv` | Visual check of 150 random hash matches that are not byte-identical. All 150 were judged the same image. For the labeling and review procedure, see Section III-B of the paper |
-| `figshare_plane_labels.csv` | Imaging plane of each Figshare slice; `plane_source` gives the origin of each label. **These are not radiologist labels**; for the procedure, see Sections III-E and V of the paper |
+| [visual_check_150_pairs.csv](lists/visual_check_150_pairs.csv) | Visual review of 150 nonidentical file pairs sampled from hash matches, 50 per distance range. All 150 decisions were recorded as the same slice (`S`). See Section III-B. |
+| [figshare_plane_labels.csv](lists/figshare_plane_labels.csv) | Imaging planes for 3,064 Figshare slices. The `plane_source` field distinguishes 1,136 manually labeled slices from 1,928 classifier predictions. See Sections III-E and V. |
+
+### Manual review and classification
+
+**Image pairs.** We manually compared the two images in each of the 150 pairs to determine whether they showed the same MRI slice. Five undergraduate students reviewed the pair labels. All 150 pairs were recorded as matches.
+
+**Imaging planes.** We visually inspected 1,136 Figshare slices and manually labeled each as axial, coronal, or sagittal. We trained a classifier on these labels to assign planes to the remaining 1,928 slices. In the CSV, `viewed` denotes manual annotation and `classifier` denotes a prediction.
+
+### Reading the CSV fields
+
+- `label` describes the image match. The codes are `S` (same slice), `D` (different slices), and `U` (uncertain).
+- `label_agrees` compares the two datasets' tumor classes. In pair 128, BDNeuro lists pituitary and Figshare lists meningioma. The pair has a same-slice decision despite that difference. This field does not measure agreement between reviewers.
+- `plane_source` retains the original values `viewed` and `classifier`. The labels were not verified by a radiologist. The included scripts do not reproduce the plane classifier's training or cross-validation.
 
 Perceptual hashes do not match mirrored images, so `bdneuro_hash_matches.csv` alone undercounts the duplicates. "Copy" means an image correlation above 0.98; slices of different Figshare patients stayed below that value in our check. This is an image test, not proof of patient identity.
 
