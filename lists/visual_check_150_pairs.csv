@@ -1,4 +1,4 @@
-pair_id,ai_label,bin,d,phash_dist,dhash_dist,bdneuro_file,partner_dataset,partner_file,bdneuro_class,partner_class,label_agrees
+pair_id,label,bin,d,phash_dist,dhash_dist,bdneuro_file,partner_dataset,partner_file,bdneuro_class,partner_class,label_agrees
 1,S,0-2,2,2,1,train/glioma/glioma_train_01201.jpg,figshare,2188,glioma,glioma,True
 2,S,0-2,2,2,0,val/glioma/glioma_val_00073.jpg,kaggle,Training/glioma/Tr-gl_1045.jpg,glioma,glioma,True
 3,S,0-2,0,0,0,train/pituitary/pituitary_train_01013.jpg,kaggle,Testing/pituitary/Te-pi_230.jpg,pituitary,pituitary,True
